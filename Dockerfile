@@ -63,8 +63,8 @@ RUN /bin/bash -c "source /opt/ros/noetic/setup.bash && \
                   catkin_make"
 
 # ─── Tus scripts ───
-COPY scripts/puppypi_system/puppy_ibvs_controller.py /puppy_ibvs_controller.py
-COPY scripts/puppypi_system/puppy_pov.py /puppy_pov.py
+COPY scripts/puppypi_system/python/ibvs_controller.py /ibvs_controller.py
+COPY scripts/puppypi_system/python/puppy_pov.py /puppy_pov.py
 COPY scripts/puppy_frame_processing.py /puppy_frame_processing.py
 COPY scripts/puppy_command.py /puppy_command.py
 
